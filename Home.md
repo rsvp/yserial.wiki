@@ -9,6 +9,6 @@ data.
 
 ## Memorable links
 
-     - https://git.io/yserial points to the GitHub repository.
-     - https://git.io/y_serial points to the latest module directly.
-     - Ten-minute HOWTO guide at http://yserial.sourceforge.net
+- https://git.io/yserial points to the GitHub repository.
+- https://git.io/y_serial points to the latest module directly.
+- Ten-minute HOWTO guide at http://yserial.sourceforge.net
