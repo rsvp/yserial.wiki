@@ -11,4 +11,4 @@ data.
 
 - https://git.io/yserial points to the GitHub repository.
 - https://git.io/y_serial points to the latest module directly.
-- Ten-minute HOWTO guide at http://yserial.sourceforge.net
+- Ten-minute HOWTO guide at http://nbviewer.ipython.org/urls/git.io/yserial-HOWTO.ipynb
